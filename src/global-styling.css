@@ -7,7 +7,7 @@ body {
 }
 
 body {
-  background-image: url("/bakgrund.jpg");
+  background-image: url("bkgrnd_1.avif");
   background-size: cover;      /* täcker hela ytan utan att sträckas */
   background-position: center;
   background-repeat: no-repeat;
