@@ -1,0 +1,15 @@
+/* src/global-styling.css */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden; /* ingen scroll */
+}
+
+body {
+  background-image: url("/bakgrund.jpg");
+  background-size: cover;      /* täcker hela ytan utan att sträckas */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #000;      /* fallback medan bilden laddas */
+}
